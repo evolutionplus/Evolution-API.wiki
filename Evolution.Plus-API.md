@@ -24,6 +24,8 @@ Returns an array with an authorization token and token lifetime (60 minutes). Th
 | timelife      | Number  | Token lifetime, seconds   |
 
 
+
+
 ## Actions
 Getting a list of user actions according to the specified parameters.
 
