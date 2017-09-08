@@ -25,6 +25,8 @@ Returns an array with an authorization token and token lifetime (60 minutes). Th
 
 
 
+***
+
 
 ## Actions
 Getting a list of user actions according to the specified parameters.
@@ -57,6 +59,7 @@ Returns an array of actions according to the specified data selection parameters
 | date  | Date/Time  | Action date and time       |
 | user_id      | Number  | User ID   |
 
+***
 
 ## Add action
 User action registering in accordance with the list of action types specified in the platform settings. You must specify the user ID or his hash code, as well as the action type code.
@@ -84,7 +87,7 @@ If the action is successfully added, its ID to be returned.
 | ------------- | ------- | ------------------------- |
 | action_id  | Number | Action ID       |
 
-
+***
 
 ## Action cancel
 User actions deletion is executed by external code EXT_ID. All awards associated with actions are also to be deleted.
@@ -109,7 +112,7 @@ Returns the number of found actions with the code ext_id.
 | actions  | Number | Number of actions to be deleted |
 
 
-
+***
 
 ## USER
 Receiving the user's personal data according to specified parameters. One of the parameters should be specified.
@@ -143,6 +146,7 @@ Returns an array with the user's personal data.
 | referrer_user_id  | Number | Referrer |
 | admin_description | Text | Administrator’s notes |
 
+***
 
 ## User adding.
 A new user creation in the platform. A username must be specified.
@@ -167,7 +171,7 @@ POST `evolution.plus/api/method/user.add`
 
 If the user is successfully added, his ID to be returned.
 
-
+***
 
 ## User editing
 Editing user data. User external code or user ID must be specified.
@@ -194,7 +198,7 @@ POST `evolution.plus/api/method/user.update`
 
 If the user is successfully edited, his ID to be returned.
 
-
+***
 
 ## Payment transaction
 Adding a new user payment transaction. While debiting, a negative transaction amount is indicated.
@@ -216,7 +220,7 @@ POST `evolution.plus/api/method/money.add`
 
 If the transaction is successfully added, "OK" to be returned.
 
-
+***
 
 ## User achievement
 Progress parameters and user current progress of achievement.
