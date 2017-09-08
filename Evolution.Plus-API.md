@@ -11,8 +11,8 @@ POST `evolution.plus/api/access_token`
 
 | Returns       | Type    | Description               |
 | ------------- | ------- | ------------------------- |
-| account_id    | Number  | Evolution.Plus account ID |
-| secret_code   | String  | Passcode                  |
+| account_id    | Number  | Evolution+ account ID |
+| secret_code   | String  | Evolution+ secret code     |
 
 ### Returns
 
