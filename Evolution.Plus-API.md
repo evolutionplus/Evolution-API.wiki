@@ -72,7 +72,7 @@ POST `evolution.plus/api/method/action.add`
 
 | Parameter       | Type    | Description               |
 | ------------- | ------- | ------------------------- |
-| user_code    | Number | Evolution.Plus user ID |
+| user_code    | Number | Evolution+ user ID |
 | action_code   | String | Action type code     |
 | time    | UNIXTIME | Action date and time |
 | value   | Number | Quantity value      |
