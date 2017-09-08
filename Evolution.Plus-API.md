@@ -1,4 +1,4 @@
-# API Evolution+ documentation
+# Evolution+ API documentation
 
 ## Initialization
 To work with the API, initialization is required using the private key and account ID.
